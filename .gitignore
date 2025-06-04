@@ -1,0 +1,69 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+.pnpm-store
+node_modules
+.DS_Store
+*.pem
+
+# Build directory
+dist
+dist-ssr
+*.local
+
+# Cache directories
+.cache
+.temp
+.tmp
+
+# Environment variables
+.env
+.env.*
+.venv
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vite specific
+.vite
+manifest.json
+*.d.ts
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Optional prettier cache
+.prettiercache
+
+# Optional next.js build output
+.next
+
+# Optional turbo build system
+.turbo
+
+# Optional pnpm files
+pnpm-lock.yaml
+
+# Optional macOS files
+.DS_Store
