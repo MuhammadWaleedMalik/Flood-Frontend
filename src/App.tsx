@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+const reactLogo = "/site-media/35ef61ed53-react.svg";
+const viteLogo = "/vite.svg";
 import './App.css'
 
 function App() {
